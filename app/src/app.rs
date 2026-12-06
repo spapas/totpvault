@@ -2770,7 +2770,7 @@ mod tests {
         let a = acc("alice", "Example");
         let uri = totp::provisioning_uri(&a).unwrap();
         let img = qr_color_image(&uri).unwrap();
-        assert!(!img.pixels.is_empty());
+        assert!(!img.pixels().is_empty());
         assert!(img.width() >= 100 && img.height() >= 100);
         // Fail closed on payloads that exceed QR capacity.
         assert!(qr_color_image(&"x".repeat(8000)).is_err());

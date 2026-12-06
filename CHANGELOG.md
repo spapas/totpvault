@@ -5,6 +5,12 @@ Versions are `X.Y.Z` and release tags are `vX.Y.Z` (must match `VERSION`).
 
 ## [Unreleased]
 
+### Changed
+
+- Dependencies: `eframe` 0.37 → 0.38, `tray-icon` 0.26 → 0.28 (brings `muda`
+  0.21 → 0.22), plus lockfile bumps (37 crates; `serde_json` 1.0.156,
+  `zeroize` 1.9.2, `sha2` 0.11.3). Fixes the yanked `pin-project-lite` 0.2.18.
+
 ## [3.2.0] - 2026-11-24
 
 ### Added
