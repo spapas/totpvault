@@ -10,6 +10,9 @@ Versions are `X.Y.Z` and release tags are `vX.Y.Z` (must match `VERSION`).
 - Dependencies: `eframe` 0.37 → 0.38, `tray-icon` 0.26 → 0.28 (brings `muda`
   0.21 → 0.22), plus lockfile bumps (37 crates; `serde_json` 1.0.156,
   `zeroize` 1.9.2, `sha2` 0.11.3). Fixes the yanked `pin-project-lite` 0.2.18.
+- Lockfile patch refresh: `serde` 1.0.230, `serde_json` 1.0.157, `rand`
+  0.10.5, `indexmap` 2.15, `ksni` 0.3.9, `tokio` 1.54.2, `unicode-segmentation`
+  1.14.
 
 ## [3.2.0] - 2026-11-24
 
