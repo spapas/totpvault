@@ -3,7 +3,7 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions are `X.Y.Z` and release tags are `vX.Y.Z` (must match `VERSION`).
 
-## [Unreleased]
+## [3.2.1] - 2026-12-21
 
 ### Changed
 

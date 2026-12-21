@@ -1,6 +1,6 @@
 [package]
 name = "totpvault"
-version = "3.2.0"
+version = "3.2.1"
 edition = "2024"
 license = "MIT"
 
@@ -12,7 +12,7 @@ image = { version = "0.25.10", default-features = false, features = ["png"] }
 qrcode = "0.15.0"
 serde_json = "1.0.154"
 tray-icon = { version = "0.28", default-features = false, features = ["ksni"] }
-totpvault-i18n = { version = "3.2.0", path = "../crates/i18n" }
-totpvault-qrimg = { version = "3.2.0", path = "../crates/qrimg" }
-totpvault-totp = { version = "3.2.0", path = "../crates/totp" }
-totpvault-vault = { version = "3.2.0", path = "../crates/vault" }
+totpvault-i18n = { version = "3.2.1", path = "../crates/i18n" }
+totpvault-qrimg = { version = "3.2.1", path = "../crates/qrimg" }
+totpvault-totp = { version = "3.2.1", path = "../crates/totp" }
+totpvault-vault = { version = "3.2.1", path = "../crates/vault" }

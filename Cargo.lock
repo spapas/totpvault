@@ -3417,7 +3417,7 @@ dependencies = [
 
 [[package]]
 name = "totpvault"
-version = "3.2.0"
+version = "3.2.1"
 dependencies = [
  "arboard",
  "dirs",
@@ -3434,14 +3434,14 @@ dependencies = [
 
 [[package]]
 name = "totpvault-i18n"
-version = "3.2.0"
+version = "3.2.1"
 dependencies = [
  "sys-locale",
 ]
 
 [[package]]
 name = "totpvault-qrimg"
-version = "3.2.0"
+version = "3.2.1"
 dependencies = [
  "image",
  "qrcode",
@@ -3452,7 +3452,7 @@ dependencies = [
 
 [[package]]
 name = "totpvault-totp"
-version = "3.2.0"
+version = "3.2.1"
 dependencies = [
  "data-encoding",
  "hmac",
@@ -3464,7 +3464,7 @@ dependencies = [
 
 [[package]]
 name = "totpvault-vault"
-version = "3.2.0"
+version = "3.2.1"
 dependencies = [
  "aead",
  "argon2",
