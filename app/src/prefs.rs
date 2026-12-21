@@ -27,7 +27,12 @@ fn save_all(map: &serde_json::Map<String, serde_json::Value>) {
     {
         return;
     }
-    let _ = std::fs::write(p, serde_json::Value::Object(map.clone()).to_string());
+    // Temp + rename so a crash mid-write never leaves truncated JSON.
+    let tmp = p.with_extension("json.tmp");
+    let json = serde_json::Value::Object(map.clone()).to_string();
+    if std::fs::write(&tmp, json).is_ok() {
+        let _ = std::fs::rename(&tmp, &p);
+    }
 }
 
 fn load_key(key: &str) -> Option<String> {

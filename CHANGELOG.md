@@ -13,6 +13,11 @@ Versions are `X.Y.Z` and release tags are `vX.Y.Z` (must match `VERSION`).
 - Lockfile patch refresh: `serde` 1.0.230, `serde_json` 1.0.157, `rand`
   0.10.5, `indexmap` 2.15, `ksni` 0.3.9, `tokio` 1.54.2, `unicode-segmentation`
   1.14.
+- Lockfile patch refresh: `eframe`/`egui` 0.38.1, `tokio` 1.55.0, `cc` 1.15.0,
+  `libc` 0.2.192, `smallvec` 1.16.7, `zune-jpeg` 0.5.17 (35 crates total).
+- Split `app.rs` into modules (logic, core, theme, views, login, main_view,
+  dialog, tests); atomic prefs write; release `panic = "abort"`; CI installs
+  cargo-audit/cargo-deny via prebuilt binaries.
 
 ## [3.2.0] - 2026-11-24
 
